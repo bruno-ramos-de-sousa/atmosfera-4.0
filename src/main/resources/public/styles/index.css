@@ -257,10 +257,10 @@ body {
   cursor: pointer;
 }
 
-#button-forward span:first-child,
-#button-forward span:last-child,
-#button-backward span:first-child,
-#button-backward span:last-child {
+#button-next span:first-child,
+#button-next span:last-child,
+#button-previous span:first-child,
+#button-previous span:last-child {
   position: absolute;
   left: 50%;
   top: 50%;
@@ -272,17 +272,17 @@ body {
   cursor: pointer;
 }
 
-#button-backward span:first-child {
+#button-previous span:first-child {
   transform: translate(-50%, -50%) rotate(-45deg);
 }
-#button-backward span:last-child {
+#button-previous span:last-child {
   transform: translate(-50%, -50%) rotate(45deg);
 }
 
-#button-forward span:first-child {
+#button-next span:first-child {
   transform: translate(50%, -50%) rotate(135deg);
 }
-#button-forward span:last-child {
+#button-next span:last-child {
   transform: translate(50%, -50%) rotate(-135deg);
 }
 

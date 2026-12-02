@@ -298,8 +298,8 @@ body {
   }
 }
 
-#button-forward,
-#button-backward {
+#button-next,
+#button-previous {
 
   span:first-child,
   span:last-child {
@@ -315,7 +315,7 @@ body {
   }
 }
 
-#button-backward {
+#button-previous {
   span:first-child {
     transform: translate(-50%, -50%) rotate(-45deg);
   }
@@ -325,7 +325,7 @@ body {
   }
 }
 
-#button-forward {
+#button-next {
   span:first-child {
     transform: translate(50%, -50%) rotate(135deg);
   }
