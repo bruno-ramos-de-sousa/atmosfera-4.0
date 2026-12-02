@@ -290,7 +290,7 @@ async function loadingDataHome() {
 
     if (Array.isArray(listRegistros) && listRegistros.length > 0) {
       const sortedRegistros = [...listRegistros].sort((a, b) => Number(b.time_stamp) - Number(a.time_stamp));
-      registroSensores = sortedRegistros.slice(0, 4);
+      registroSensores = sortedRegistros.slice(0, 4).sort((a, b) => Number(a.id_dispositivo_fk) - Number(b.id_dispositivo_fk));
 
       const averageTemperature = calculateAverage(registroSensores, 'temperatura');
       const averageHumidity = calculateAverage(registroSensores, 'umidade');
