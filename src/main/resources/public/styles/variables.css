@@ -1,4 +1,5 @@
 :root {
+  /* ---------- Cores ---------- */
   --primary-blue: #192cff;
   --secondary-blue: #19a5ff;
   --weak-blue: rgba(25, 165, 255, 0.4);
@@ -12,6 +13,19 @@
   --weak-grey: #f8f8f8;
   --off-white: #faf9f6;
 
+  /* ---------- Modo Escuro ---------- */
+  --strong-black: #0e0f0f;
+  --primary-black: #171a1a;
+
+  --light-grey: #cccccc;
+  --medium-grey: #949494;
+  --border-grey: #747474;
+
+  --primary-red: #730202;
+  --secondary-red: #912424;
+  --weak-red: #d93025;
+
+  /* ---------- Tipografia ---------- */
   --temp-size: 80px;
   --big-tittle-size: 30px;
   --body-text-size: 24px;
@@ -20,15 +34,18 @@
 
   --font-family: "inter", sans-serif;
 
+  /* ---------- Espaçamento ---------- */
   --hg-spacing: 20px;
   --md-spacing: 15px;
   --low-spacing: 10px;
 
+  /* ---------- Bordas ---------- */
   --hg-border-radius: 20px;
   --md-border-radius: 7px;
   --low-border-radius: 4px;
 }
 
+/* ---------- Responsividade ---------- */
 @media all and (max-width: 728px) {
   :root {
     --temp-size: 40px;
